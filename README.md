@@ -8,7 +8,7 @@ A cartoon management game about running a golf driving range. No course. No dres
 
 **[Get the latest version](https://github.com/MannixaDev/TheRange/releases/latest)** (Windows, about 43 MB, free)
 
-1. Download `TheRange-2.0-windows.zip`.
+1. Download `TheRange-2.0.1-windows.zip`.
 2. Right-click it and choose **Extract All**.
 3. Open the `TheRange` folder and run `TheRange.exe`.
 
